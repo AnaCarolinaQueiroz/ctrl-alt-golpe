@@ -1,6 +1,6 @@
 # Ctrl+Alt+Golpe
 
-Detector de golpes e phishing para mensagens em português, feito para o Hack Brasil 2026 (trilha Cibersegurança).
+Detector de golpes e phishing para mensagens em português (trilha Cibersegurança).
 
 > Projeto em construção.
 
